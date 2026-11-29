@@ -8,7 +8,7 @@ Implementation of **Sample-Routed AdaBoost Based on Class-Contrast Fuzzy Granula
 - `sr_adaboost/fuzzy_granulation_features.py`: train-fold preprocessing, mutual-information subspace selection, class-wise reference selection, and 12-dim class-contrast features.
 - `sr_adaboost/self_relation_only.py`: self-relation exclusion for training reference rows.
 - `sr_adaboost/sample_routed_adaboost.py`: repeated OOF confidence thresholding and sample-level routing.
-- `experiments/`: preprocessing, main ablation, baseline comparison, sensitivity, statistical test, multi-class OvR, and efficiency scripts.
+- `experiments/`: preprocessing, main ablation, baseline comparison, sensitivity, statistical test, multi-class OvR, efficiency, and prospective validation (`run_prospective_validation.py`) scripts.
 - `examples/quickstart.py`: minimal runnable example on scikit-learn's Breast Cancer dataset.
 
 ## Requirements
