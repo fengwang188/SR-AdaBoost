@@ -1,0 +1,22 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Large data archives & experiment outputs
+raw_data/
+*.joblib
+*.zip
+results/
+results_*/
+figures/*.png
+figures/*.pdf
+figures/*.svg
